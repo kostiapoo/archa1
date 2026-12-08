@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Арча. Обучение — курсы для бухгалтеров и кадровиков</title>
+  <meta name="description" content="Онлайн-курсы для бухгалтеров и кадровиков: повышение квалификации, сертификаты, вебинары.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#hero" class="logo">
+        <img src="assets/logo.svg" alt="Арча.Обучение" class="logo__img" width="40" height="40">
+        <span class="logo__text">Арча<span>.</span>Обучение</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" hidden>
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a href="#how" class="nav__link">Как учимся</a></li>
+          <li><a href="#features" class="nav__link">Преимущества</a></li>
+          <li><a href="#courses" class="nav__link">Курсы</a></li>
+          <li><a href="#order" class="nav__link">Заявка</a></li>
+        </ul>
+        <a href="#order" class="btn btn--primary nav__cta">Записаться</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__badge">Новое направление</p>
+          <h1 class="hero__title">Обучение для бухгалтеров и кадровиков</h1>
+          <p class="hero__subtitle">
+            Онлайн-курсы от практиков: налоги, зарплата, кадры, ЭДО.
+            Короткие уроки, проверка знаний и сертификат по окончании.
+          </p>
+          <div class="hero__actions">
+            <a href="#order" class="btn btn--primary">Оставить заявку</a>
+            <a href="#courses" class="btn btn--ghost">Смотреть курсы</a>
+          </div>
+          <ul class="hero__stats">
+            <li><strong>12+</strong><span>курсов</span></li>
+            <li><strong>4–8</strong><span>недель на курс</span></li>
+            <li><strong>100%</strong><span>онлайн</span></li>
+          </ul>
+        </div>
+        <div class="hero__visual">
+          <img src="assets/hero.svg" alt="Онлайн-обучение" class="hero__img">
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--muted" id="how">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__eyebrow">Как учимся</p>
+          <h2 class="section__title">Три шага до сертификата</h2>
+          <p class="section__lead">Без отрыва от работы — уроки доступны в любое время.</p>
+        </header>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step__num">01</span>
+            <img src="assets/icon-order.svg" alt="Заявка" class="icon" width="56" height="56">
+            <h3 class="step__title">Оставьте заявку</h3>
+            <p class="step__text">Выберите курс и заполните форму — куратор свяжется и поможет с выбором.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">02</span>
+            <img src="assets/icon-lessons.svg" alt="Уроки" class="icon" width="56" height="56">
+            <h3 class="step__title">Проходите уроки</h3>
+            <p class="step__text">Видео, конспекты и практические задания. Доступ — 24/7 с любого устройства.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">03</span>
+            <img src="assets/icon-cert.svg" alt="Сертификат" class="icon" width="56" height="56">
+            <h3 class="step__title">Получите сертификат</h3>
+            <p class="step__text">Сдайте итоговый тест и получите сертификат о повышении квалификации.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__eyebrow">Почему Арча</p>
+          <h2 class="section__title">Учим тому, что пригодится завтра</h2>
+          <p class="section__lead">Программа обновляется вместе с законодательством.</p>
+        </header>
+
+        <div class="cards">
+          <article class="card">
+            <img src="assets/icon-teachers.svg" alt="Преподаватели" class="icon" width="56" height="56">
+            <h3 class="card__title">Преподаватели-практики</h3>
+            <p class="card__text">Ведут действующие бухгалтеры, аудиторы и кадровики.</p>
+          </article>
+          <article class="card">
+            <img src="assets/icon-access.svg" alt="Доступ" class="icon" width="56" height="56">
+            <h3 class="card__title">Доступ 24/7</h3>
+            <p class="card__text">Учитесь в удобное время, уроки доступны с телефона и ПК.</p>
+          </article>
+          <article class="card">
+            <img src="assets/icon-practice.svg" alt="Практика" class="icon" width="56" height="56">
+            <h3 class="card__title">Практика на кейсах</h3>
+            <p class="card__text">Разбираем реальные ситуации из бухгалтерии и кадров.</p>
+          </article>
+          <article class="card">
+            <img src="assets/icon-cert.svg" alt="Сертификат" class="icon" width="56" height="56">
+            <h3 class="card__title">Сертификат</h3>
+            <p class="card__text">Документ о повышении квалификации после итогового теста.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--muted" id="courses">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__eyebrow">Курсы</p>
+          <h2 class="section__title">Выберите направление</h2>
+          <p class="section__lead">Старт групп каждый месяц, запись открыта.</p>
+        </header>
+
+        <div class="stats">
+          <div class="stat"><span class="stat__value">12+</span><span class="stat__label">курсов в каталоге</span></div>
+          <div class="stat"><span class="stat__value">3 500+</span><span class="stat__label">выпускников</span></div>
+          <div class="stat"><span class="stat__value">4.8/5</span><span class="stat__label">средняя оценка</span></div>
+        </div>
+
+        <div class="plans">
+          <article class="plan">
+            <h3 class="plan__name">Налоги и отчётность</h3>
+            <p class="plan__price">6 недель<span>/курс</span></p>
+            <ul class="plan__list">
+              <li>НДС, налог на прибыль, УСН</li>
+              <li>Разбор изменений 2025</li>
+              <li>Практические кейсы</li>
+            </ul>
+            <a href="#order" class="btn btn--ghost btn--block">Записаться</a>
+          </article>
+          <article class="plan plan--featured">
+            <p class="plan__tag">Популярный</p>
+            <h3 class="plan__name">Зарплата и кадры</h3>
+            <p class="plan__price">5 недель<span>/курс</span></p>
+            <ul class="plan__list">
+              <li>Расчёт зарплаты и взносов</li>
+              <li>Кадровые документы</li>
+              <li>Электронные трудовые</li>
+            </ul>
+            <a href="#order" class="btn btn--primary btn--block">Записаться</a>
+          </article>
+          <article class="plan">
+            <h3 class="plan__name">ЭДО и ЭП</h3>
+            <p class="plan__price">4 недели<span>/курс</span></p>
+            <ul class="plan__list">
+              <li>Электронный документооборот</li>
+              <li>Работа с электронной подписью</li>
+              <li>Интеграция с 1С</li>
+            </ul>
+            <a href="#order" class="btn btn--ghost btn--block">Записаться</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="order">
+      <div class="container order">
+        <div class="order__intro">
+          <p class="section__eyebrow">Заявка</p>
+          <h2 class="section__title">Запишитесь на курс или задайте вопрос</h2>
+          <p class="section__lead">Перезвоним в рабочее время, поможем выбрать курс и расскажем об условиях.</p>
+          <ul class="order__points">
+            <li>Бесплатная консультация</li>
+            <li>Рассрочка оплаты</li>
+            <li>Корпоративное обучение</li>
+          </ul>
+        </div>
+
+        <form class="form" action="#" method="post">
+          <div class="form__row">
+            <label class="form__field">
+              <span class="form__label">Имя</span>
+              <input class="form__input" type="text" name="name" placeholder="Как к вам обращаться" required minlength="2">
+            </label>
+            <label class="form__field">
+              <span class="form__label">Телефон</span>
+              <input class="form__input" type="tel" name="phone" placeholder="+7 (___) ___-__-__" required>
+            </label>
+          </div>
+          <label class="form__field">
+            <span class="form__label">Интересующий курс</span>
+            <select class="form__input" name="course" required>
+              <option value="" selected disabled>Выберите курс</option>
+              <option value="tax">Налоги и отчётность</option>
+              <option value="salary">Зарплата и кадры</option>
+              <option value="edo">ЭДО и ЭП</option>
+              <option value="question">Просто вопрос</option>
+            </select>
+          </label>
+          <label class="form__field">
+            <span class="form__label">Комментарий</span>
+            <textarea class="form__input form__input--area" name="comment" rows="3" placeholder="Удобное время звонка, вопросы"></textarea>
+          </label>
+          <label class="form__check">
+            <input type="checkbox" required>
+            <span>Согласен на обработку персональных данных</span>
+          </label>
+          <button type="submit" class="btn btn--primary btn--block">Отправить заявку</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#hero" class="logo">
+          <img src="assets/logo.svg" alt="Арча.Обучение" class="logo__img" width="40" height="40">
+          <span class="logo__text">Арча<span>.</span>Обучение</span>
+        </a>
+        <p class="footer__text">Онлайн-курсы для бухгалтеров, кадровиков и специалистов по ЭДО.</p>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__title">Контакты</h3>
+        <ul class="footer__list">
+          <li><a href="tel:88002012267">8-800-201-22-67</a></li>
+          <li><a href="mailto:learn@archa-sv.ru">learn@archa-sv.ru</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__title">Разделы</h3>
+        <ul class="footer__list">
+          <li><a href="#how">Как учимся</a></li>
+          <li><a href="#features">Преимущества</a></li>
+          <li><a href="#courses">Курсы</a></li>
+          <li><a href="#order">Заявка</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© 2025 Арча-сервис. Учебный проект.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
